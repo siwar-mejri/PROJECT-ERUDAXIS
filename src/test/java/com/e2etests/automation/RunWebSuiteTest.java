@@ -9,7 +9,8 @@ import static io.cucumber.junit.CucumberOptions.SnippetType.CAMELCASE;
 @RunWith(Cucumber.class)
 @CucumberOptions(
 		features = {"src/spec/features"},
-		plugin = {"pretty", "html:target/cucumber-report.html", "json:target/cucumber-report.json"},
+		plugin = {"pretty", "html:target/cucumber-report.html", "json:target/cucumber-report.json",
+				  "io.qameta.allure.cucumber7jvm.AllureCucumber7Jvm"},
 		//tags = ("@authentification_valide"),
 		//tags = ("@authentification_invalide_cas1"),
 		//tags = ("@authentification_invalide_cas2"),
